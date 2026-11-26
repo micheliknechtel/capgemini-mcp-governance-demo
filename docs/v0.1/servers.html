@@ -1,0 +1,88 @@
+{
+  "servers": [
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+        "name": "io.github.micheliknechtel/playwright",
+        "title": "Playwright (approved)",
+        "description": "Approved browser automation MCP server (Microsoft Playwright).",
+        "version": "1.0.0",
+        "packages": [
+          {
+            "registryType": "npm",
+            "identifier": "@playwright/mcp",
+            "version": "latest",
+            "transport": {
+              "type": "stdio"
+            }
+          }
+        ],
+        "repository": {
+          "url": "https://github.com/microsoft/playwright-mcp",
+          "source": "github"
+        }
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "publishedAt": "2026-11-26T00:00:00Z",
+          "updatedAt": "2026-11-26T00:00:00Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+        "name": "io.github.micheliknechtel/microsoft-learn",
+        "title": "Microsoft Learn (approved)",
+        "description": "Approved remote MCP server for official Microsoft documentation.",
+        "version": "1.0.0",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://learn.microsoft.com/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "publishedAt": "2026-11-26T00:00:00Z",
+          "updatedAt": "2026-11-26T00:00:00Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+        "name": "io.github.micheliknechtel/github",
+        "title": "GitHub MCP (approved)",
+        "description": "Approved GitHub remote MCP server.",
+        "version": "1.0.0",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://api.githubcopilot.com/mcp/"
+          }
+        ],
+        "repository": {
+          "url": "https://github.com/github/github-mcp-server",
+          "source": "github"
+        }
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "publishedAt": "2026-11-26T00:00:00Z",
+          "updatedAt": "2026-11-26T00:00:00Z",
+          "isLatest": true
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "count": 3
+  }
+}
