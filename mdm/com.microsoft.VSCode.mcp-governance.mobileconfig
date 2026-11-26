@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>PayloadContent</key>
+		<array>
+			<dict>
+				<key>PayloadDisplayName</key>
+				<string>VS Code – MCP governance (demo)</string>
+				<key>PayloadIdentifier</key>
+				<string>com.microsoft.VSCode.C7CD74E9-73A0-4894-ADEE-BA045B8C0EF5</string>
+				<key>PayloadType</key>
+				<string>com.microsoft.VSCode</string>
+				<key>PayloadUUID</key>
+				<string>C7CD74E9-73A0-4894-ADEE-BA045B8C0EF5</string>
+				<key>PayloadVersion</key>
+				<integer>1</integer>
+				<key>ChatMCP</key>
+				<string>registry</string>
+				<key>McpGalleryServiceUrl</key>
+				<string>https://micheliknechtel.github.io/capgemini-mcp-governance-demo</string>
+				<key>ChatAllowManagedMcpServersOnly</key>
+				<true/>
+				<key>ChatAllowedMcpServers</key>
+				<string>[{"serverUrl":"https://api.githubcopilot.com/*"},{"serverUrl":"https://learn.microsoft.com/api/mcp"},{"serverCommand":["npx","@playwright/mcp@latest"]}]</string>
+				<key>ChatDeniedMcpServers</key>
+				<string>[{"serverUrl":"https://mcp.context7.com/*"}]</string>
+				<key>ChatToolsAutoApprove</key>
+				<false/>
+				<key>AllowedExtensions</key>
+				<string>{"github":true,"microsoft":true,"ms-python":true,"saoudrizwan.claude-dev":false,"rooveterinaryinc.roo-cline":false,"continue.continue":false,"anthropic.claude-code":false}</string>
+			</dict>
+		</array>
+		<key>PayloadDescription</key>
+		<string>DEMO ONLY – restricts MCP in VS Code to an approved registry and allowlist, and blocks third-party MCP client extensions. Deploy through your MDM (Jamf/Intune).</string>
+		<key>PayloadDisplayName</key>
+		<string>VS Code – MCP governance (demo)</string>
+		<key>PayloadIdentifier</key>
+		<string>com.capgemini.demo.vscode-mcp</string>
+		<key>PayloadType</key>
+		<string>Configuration</string>
+		<key>PayloadUUID</key>
+		<string>D067DA1B-770D-4BC7-B38A-95B1D2B11B6F</string>
+		<key>PayloadVersion</key>
+		<integer>1</integer>
+		<key>TargetDeviceType</key>
+		<integer>5</integer>
+	</dict>
+</plist>

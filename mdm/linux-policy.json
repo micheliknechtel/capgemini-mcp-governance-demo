@@ -1,0 +1,9 @@
+{
+  "ChatMCP": "registry",
+  "McpGalleryServiceUrl": "https://micheliknechtel.github.io/capgemini-mcp-governance-demo",
+  "ChatAllowManagedMcpServersOnly": true,
+  "ChatAllowedMcpServers": "[{\"serverUrl\":\"https://api.githubcopilot.com/*\"},{\"serverUrl\":\"https://learn.microsoft.com/api/mcp\"},{\"serverCommand\":[\"npx\",\"@playwright/mcp@latest\"]}]",
+  "ChatDeniedMcpServers": "[{\"serverUrl\":\"https://mcp.context7.com/*\"}]",
+  "ChatToolsAutoApprove": false,
+  "AllowedExtensions": "{\"github\":true,\"microsoft\":true,\"ms-python\":true,\"saoudrizwan.claude-dev\":false,\"rooveterinaryinc.roo-cline\":false,\"continue.continue\":false,\"anthropic.claude-code\":false}"
+}

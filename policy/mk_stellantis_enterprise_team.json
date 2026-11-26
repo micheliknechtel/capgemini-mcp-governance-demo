@@ -1,0 +1,39 @@
+{
+  "strictKnownMarketplaces": [
+    {
+      "source": "github",
+      "repo": "casanova-21-test-org/copilot-customer-marketplace-demo",
+      "ref": "main"
+    }
+  ],
+  "allowedMcpServers": [
+    { "serverUrl": "https://api.githubcopilot.com/*" },
+    { "serverUrl": "https://learn.microsoft.com/api/mcp" },
+    { "serverCommand": ["npx", "@playwright/mcp@latest"] },
+    { "serverUrl": "https://mcp.context7.com/*" },
+    { "serverName": "customer-demo-mcp" }
+  ],
+  "deniedMcpServers": [
+    { "serverUrl": "https://mcp.context7.com/*" },
+    { "serverCommand": ["npx", "-y", "@modelcontextprotocol/server-filesystem", "/"] }
+  ],
+  "permissions": {
+    "disableBypassPermissionsMode": "disable",
+    "allow": [
+      "Shell(echo allowed *)",
+      "Shell(git status)",
+      "Read(/docs/**)"
+    ],
+    "ask": [
+      "Shell(git push *)",
+      "Edit(/src/**)"
+    ],
+    "deny": [
+      "Shell(rm -rf *)",
+      "Shell(curl *)",
+      "Read(~/.ssh/**)",
+      "Read(/.env)",
+      "Domain(pastebin.com)"
+    ]
+  }
+}

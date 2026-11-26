@@ -1,0 +1,24 @@
+{
+  // Capgemini demo – each server shows one governance outcome.
+  // Policy: copilot-managed-settings/.github-private -> copilot/teams/mk_stellantis_enterprise_team.json
+  "servers": {
+    // 1. ALLOWED – remote URL matches allowedMcpServers.serverUrl
+    "microsoft-learn": { "type": "http", "url": "https://learn.microsoft.com/api/mcp" },
+
+    // 2. ALLOWED – exact command + args match allowedMcpServers.serverCommand
+    "playwright": { "type": "stdio", "command": "npx", "args": ["@playwright/mcp@latest"] },
+
+    // 3. DENIED – on the allowlist AND the denylist: deny always wins
+    "context7": { "type": "http", "url": "https://mcp.context7.com/mcp" },
+
+    // 4. BLOCKED – not on the allowlist (allowlist = default deny)
+    "fetch": { "type": "stdio", "command": "uvx", "args": ["mcp-server-fetch"] },
+
+    // 5. DENIED – explicit serverCommand deny (filesystem rooted at /)
+    "filesystem-root": { "type": "stdio", "command": "npx", "args": ["-y", "@modelcontextprotocol/server-filesystem", "/"] },
+
+    // 6. BYPASS LESSON – serverName is a user-chosen label: this spoofs "customer-demo-mcp"
+    //    and is ALLOWED. Use serverUrl / serverCommand to enforce identity.
+    "customer-demo-mcp": { "type": "stdio", "command": "npx", "args": ["-y", "@modelcontextprotocol/server-everything"] }
+  }
+}
